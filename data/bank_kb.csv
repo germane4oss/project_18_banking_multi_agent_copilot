@@ -1,0 +1,15 @@
+section_id,domain,title,text
+ca_fees,current_accounts,Current account fees and balances,"Current accounts (checking accounts) have a $95 annual account fee. A $12 monthly maintenance fee applies unless your average daily balance stays above $1,500. Overdraft transactions incur a $35 fee per transaction."
+ca_features,current_accounts,Current account features,"Current accounts include online transfers, bill pay, and no limit on transactions per month."
+sv_rules,savings,Savings account closure and withdrawal rules,Savings accounts require 30 days written notice to close. Closing a savings account before 30 days incurs a $30 early closure fee. Savings accounts allow up to 6 withdrawals per calendar month.
+sv_interest,savings,Savings interest rates,"Savings accounts earn 4.10% annual percentage yield (APY), compounded daily and credited monthly."
+cd_usage,cards,Card spending limits and travel,"Credit cards have a $5,000 spending limit per billing cycle unless your agreement states otherwise. Card purchases abroad are often declined unless you file a travel notice at least 48 hours before departure."
+cd_fraud,cards,Unauthorized card charges and disputes,"If an unauthorized charge appears on your card, report it within 24 hours of discovery. We open a dispute and provide provisional credit within 10 business days of the dispute."
+cd_replace,cards,Replacement card timing,Replacement cards arrive in 5-7 business days after a loss report. Expedited replacement is available where offered but is not guaranteed.
+cd_apr,cards,Card interest rates,Interest on your credit card balance accrues at 18.99% variable annual percentage rate (APR). Cash advances accrue at 24.99% variable APR plus a cash advance fee.
+pm_wire,payments,Wire transfer limits,"Domestic wire transfers have a maximum of $10,000 per day per account."
+pm_dep,payments,Mobile deposit holds,A mobile deposit can be placed on hold for up to 2 business days before funds are available.
+pm_ext,payments,External bill payments and card authorization,"External bill payments, including mortgage autopay, post overnight and can reduce your available balance before card authorizations on the same day."
+ln_general,loans,Loan decisions,Loan decisions are based on credit review and published criteria. Approval is not guaranteed and timelines vary.
+ln_prepay,loans,Early loan settlement,Personal loans settled within the first 2 years incur a 2% early settlement fee.
+cn_privacy,conduct,Customer privacy program,We protect customer information under our privacy program. Employees must not share customer data outside secure systems.

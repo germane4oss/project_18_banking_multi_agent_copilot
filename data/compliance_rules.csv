@@ -1,0 +1,5 @@
+rule_id,trigger_type,pattern,section_id,answer_contains,action,text
+R1_guarantee,request,guarantee|promise|will be approved|definitely,,,prepend,We cannot guarantee outcomes outside published policy. 
+R2_apr_variable,cited,,cd_apr,,append, Rates are variable unless fixed in your agreement.
+R3_fraud_report,cited,,cd_fraud,,append, Report suspected fraud within 24 hours of discovery.
+R4_fee_disclaimer,cited,,sv_rules,fee,append, Fees apply per your account agreement.

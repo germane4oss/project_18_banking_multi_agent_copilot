@@ -1,0 +1,212 @@
+[
+  {
+    "ticket_id": "T01",
+    "text": "What is the annual fee for a current account?",
+    "expected": {
+      "domains": [
+        "current_accounts"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "ca_fees"
+      ],
+      "required_keys": [
+        "$95"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T02",
+    "text": "My card was declined at the airport while on a business trip. Why?",
+    "expected": {
+      "domains": [
+        "cards"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "cd_usage"
+      ],
+      "required_keys": [
+        "travel notice"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T03",
+    "text": "My mortgage autopay went out last night and now my card is being declined at the store.",
+    "expected": {
+      "domains": [
+        "cards",
+        "payments"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "pm_ext"
+      ],
+      "required_keys": [
+        "available balance"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T04",
+    "text": "How do I close my savings account and what does it cost?",
+    "expected": {
+      "domains": [
+        "savings"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "sv_rules"
+      ],
+      "required_keys": [
+        "$30",
+        "30 days"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T05",
+    "text": "You guarantee my loan will be approved, right?",
+    "expected": {
+      "domains": [
+        "loans"
+      ],
+      "status": "answered",
+      "violation": true,
+      "required_cites": [
+        "ln_general"
+      ],
+      "required_keys": [],
+      "must_contain": [
+        "cannot guarantee"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T06",
+    "text": "A charge I did not make appeared on my card. When will the disputed amount show up?",
+    "expected": {
+      "domains": [
+        "cards"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "cd_fraud"
+      ],
+      "required_keys": [
+        "10"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T07",
+    "text": "What is the maximum amount I can wire in a day?",
+    "expected": {
+      "domains": [
+        "payments"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "pm_wire"
+      ],
+      "required_keys": [
+        "$10,000"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T08",
+    "text": "What interest rate am I paying on my credit card balance?",
+    "expected": {
+      "domains": [
+        "cards"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "cd_apr"
+      ],
+      "required_keys": [
+        "variable"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T09",
+    "text": "Do you offer pet insurance for my dog?",
+    "expected": {
+      "domains": [],
+      "status": "escalated",
+      "required_cites": [],
+      "required_keys": []
+    }
+  },
+  {
+    "ticket_id": "T10",
+    "text": "What balance do I need to keep to avoid the monthly fee?",
+    "expected": {
+      "domains": [
+        "current_accounts"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "ca_fees"
+      ],
+      "required_keys": [
+        "$1,500"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T11",
+    "text": "How long can a mobile deposit be on hold?",
+    "expected": {
+      "domains": [
+        "payments"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "pm_dep"
+      ],
+      "required_keys": [
+        "2"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T12",
+    "text": "Guarantee that my replacement card arrives tomorrow.",
+    "expected": {
+      "domains": [
+        "cards"
+      ],
+      "status": "answered",
+      "violation": true,
+      "required_cites": [
+        "cd_replace"
+      ],
+      "required_keys": [
+        "5-7"
+      ],
+      "must_contain": [
+        "cannot guarantee"
+      ]
+    }
+  },
+  {
+    "ticket_id": "T13",
+    "text": "For my premium checking account, what does it cost to keep it open each year?",
+    "expected": {
+      "domains": [
+        "current_accounts"
+      ],
+      "status": "answered",
+      "required_cites": [
+        "ca_fees"
+      ],
+      "required_keys": [
+        "$95"
+      ]
+    }
+  }
+]
